@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exceva landing page</title>
+<meta name="claude:search" content="Landing page for EXCEVA (Excellence Vanille), a Madagascar Bourbon vanilla producer, processor and exporter. Visitors browse the product range with specifications, read about sourcing, quality and supply capacity, and send an export enquiry by email or WhatsApp. Earthy design with a large logo in the hero, vanilla brown and leaf green with product photography, like a B2B commodity exporter website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Signika:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbf8f1,#1a120c);
+--ink:light-dark(#22160e,#f3ebdd);
+--soft:light-dark(#5b4a3c,#c9b9a4);
+--bean:#2b1a10;
+--cream:#f3ebdd;
+--leaf:#95a132;
+--leafdk:light-dark(#5f6a12,#b8c45a);
+--panel:light-dark(#ffffff,#24190f);
+--line:light-dark(#e4dccd,#3a2b1e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Signika,system-ui,sans-serif;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(36px,5vw,56px);font-weight:700}
+h2{font-size:clamp(30px,3.6vw,46px);font-weight:700}
+h3{font-size:21px;font-weight:700}
+p{margin:0 0 1em;max-width:66ch}
+a{color:inherit}
+.band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{font-size:clamp(18px,1.6vw,20px);color:var(--soft)}
+.kicker{font-family:Signika,sans-serif;font-weight:500;color:var(--leafdk);font-size:18px;margin-bottom:10px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px "Source Sans 3",sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn.pri{background:var(--leaf);color:#1d1408}
+.btn.pri:hover{background:#a8b43e}
+.btn.ghost{border-color:currentColor}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,nav a:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+
+/* nav */
+header{position:sticky;top:0;z-index:5;background:light-dark(#ffffffee,#1a120cee);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:20px;padding:8px max(5vw,16px);max-width:none}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Signika,sans-serif;font-weight:700;font-size:22px}
+.brand img{width:48px;height:48px;border-radius:10px;background:#fff;object-fit:contain}
+.brand small{display:block;font-weight:500;font-size:13px;color:var(--soft);margin-top:-3px}
+nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+nav a{text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:600;font-size:16px}
+nav a:hover{background:var(--line)}
+@media(max-width:860px){nav a:not(.cta){display:none}}
+nav a.cta{background:var(--leaf);color:#1d1408;border-radius:999px;padding:10px 18px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);background:var(--bean);color:var(--cream);min-height:min(78vh,720px)}
+.hero .txt{padding:clamp(40px,6vw,88px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
+.hero .tag{font-family:Signika,sans-serif;color:var(--leaf);font-size:18px;margin-bottom:14px}
+.lockup{display:flex;align-items:center;gap:clamp(18px,2.5vw,32px);margin-bottom:clamp(26px,3.5vw,44px)}
+.lockup img{flex:none;width:clamp(150px,17vw,250px);aspect-ratio:1;object-fit:contain;background:#fffdf7;border-radius:28px;padding:clamp(10px,1.2vw,18px);box-shadow:0 24px 50px -20px #000a}
+.lockup b{display:block;font:700 clamp(48px,5.6vw,84px)/.95 Signika,sans-serif;color:var(--cream);letter-spacing:.01em}
+.lockup span{display:block;font:500 clamp(20px,2.2vw,32px)/1.15 Signika,sans-serif;color:var(--leaf);margin-top:8px}
+.hero h1{font-size:clamp(30px,3.4vw,44px)}
+@media(max-width:820px){.lockup{flex-direction:column;align-items:flex-start}}
+.hero p{color:#d9ccb8}
+.hero .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+.hero figure{margin:0;position:relative}
+.hero figure img{width:100%;height:100%;object-fit:cover}
+.hero figcaption{position:absolute;left:16px;bottom:16px;background:#2b1a10dd;color:var(--cream);padding:8px 14px;border-radius:8px;font-size:15px}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.hero figure{height:56vw;min-height:240px}}
+
+/* facts strip */
+.facts{background:var(--leaf);color:#1d1408}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.facts b{display:block;font:700 clamp(28px,3vw,40px)/1.05 Signika,sans-serif}
+.facts span{font-weight:600}
+@media(max-width:760px){.facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* who */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.two img{border-radius:18px;aspect-ratio:4/3;object-fit:cover;width:100%}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+
+/* products */
+#products{background:var(--panel);border-block:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:24px;margin-top:32px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card .in{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.card .grade{font-size:15px;color:var(--leafdk);font-weight:600;margin-bottom:4px}
+.card p{font-size:16px;color:var(--soft)}
+.card dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:auto 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:15px}
+.card dt{color:var(--soft)}
+.card dd{margin:0;font-weight:600}
+.also{margin-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px}
+.also div{border-radius:18px;padding:22px;background:var(--bean);color:var(--cream)}
+.also div p{color:#d9ccb8;font-size:16px;margin:0}
+.note{font-size:15px;color:var(--soft);margin-top:24px}
+
+/* supply */
+.supply{background:var(--bean);color:var(--cream)}
+.supply .lede,.supply p{color:#d9ccb8}
+.bars{margin:28px 0 8px;display:grid;gap:14px;max-width:720px}
+.bar{display:grid;grid-template-columns:9em minmax(0,1fr);gap:14px;align-items:center}
+.bar i{display:block;height:44px;border-radius:8px;background:var(--leaf);position:relative}
+.bar i.pot{background:repeating-linear-gradient(135deg,#95a13255 0 10px,#95a13222 10px 20px);border:2px dashed var(--leaf)}
+.bar i em{position:absolute;right:12px;top:50%;transform:translateY(-50%);font:700 18px Signika,sans-serif;font-style:normal;color:#1d1408}
+.bar i.pot em{color:var(--cream)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:20px 0 0;list-style:none}
+.chips li{border:1px solid #95a13288;border-radius:999px;padding:8px 16px;font-size:16px}
+
+/* quality steps */
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;margin-top:36px;counter-reset:s}
+.steps div{padding:0 18px 0 0;position:relative}
+.steps div::before{content:"";display:block;height:6px;background:var(--leaf);border-radius:3px;margin-bottom:18px;margin-right:-18px}
+.steps div:last-child::before{margin-right:0}
+.steps h3{font-size:19px}
+.steps p{font-size:15.5px;color:var(--soft)}
+@media(max-width:1000px){.steps{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:28px}}
+@media(max-width:600px){.steps{grid-template-columns:1fr}}
+
+/* why */
+#why{background:var(--panel);border-block:1px solid var(--line)}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 40px;margin-top:32px}
+.why p{font-size:16px;color:var(--soft)}
+.why h3{color:var(--leafdk)}
+@media(max-width:900px){.why{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.why{grid-template-columns:1fr}}
+
+/* markets */
+.regions{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.regions li{background:var(--bean);color:var(--cream);border-radius:10px;padding:10px 16px;font-weight:600}
+.buyers{columns:2 260px;column-gap:32px;padding-left:1.1em;margin:0}
+.buyers li{margin-bottom:8px;break-inside:avoid}
+
+/* contact */
+#contact{background:var(--leaf);color:#1d1408}
+#contact .kicker{color:#2b1a10}
+#contact .two{align-items:start}
+form{background:#fffdf7;color:#22160e;border-radius:20px;padding:clamp(20px,3vw,32px);display:grid;gap:14px;box-shadow:0 20px 40px -24px #2b1a1088}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media(max-width:520px){.row{grid-template-columns:1fr}}
+label{display:grid;gap:4px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px "Source Sans 3",sans-serif;padding:11px 12px;border:1px solid #cfc4b0;border-radius:10px;background:#fff;color:#22160e;min-height:46px;width:100%}
+textarea{min-height:110px;resize:vertical}
+fieldset{border:0;padding:0;margin:0}
+legend{font-weight:600;font-size:15px;margin-bottom:6px}
+.ticks{display:flex;flex-wrap:wrap;gap:8px}
+.ticks label{display:flex;align-items:center;gap:8px;font-weight:400;border:1px solid #cfc4b0;border-radius:999px;padding:6px 14px 6px 10px;min-height:44px;cursor:pointer}
+.ticks input{width:18px;height:18px;min-height:0;accent-color:#5f6a12}
+.send{display:flex;gap:10px;flex-wrap:wrap}
+.send .btn.pri{background:#2b1a10;color:var(--cream)}
+.send .btn.ghost{color:#2b1a10}
+#out{display:none;background:#f3ebdd;border-radius:12px;padding:14px;font-size:15px}
+#out.on{display:block}
+#out pre{white-space:pre-wrap;font:15px/1.5 "Source Sans 3",sans-serif;margin:8px 0}
+.direct{display:grid;gap:14px;margin-top:24px}
+.direct a{display:flex;gap:12px;align-items:center;text-decoration:none;font-weight:600;font-size:18px}
+.direct svg{flex:none;width:44px;height:44px;padding:10px;border-radius:50%;background:#2b1a10;fill:var(--cream)}
+
+footer{background:var(--bean);color:#d9ccb8}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px 48px;justify-content:space-between;align-items:center}
+footer .brand{color:var(--cream)}
+footer .brand small{color:#bfae95}
+footer p{margin:0;font-size:15px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt="EXCEVA Madagascar logo"><span>EXCEVA<small>Excellence Vanille</small></span></a>
+    <nav aria-label="Main">
+      <a href="#about">Our company</a>
+      <a href="#products">Products</a>
+      <a href="#quality">Quality</a>
+      <a href="#markets">Markets</a>
+      <a class="cta" href="#contact">Contact export team</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="txt">
+    <div class="lockup"><img src="img/logo.jpg" alt="EXCEVA Madagascar logo"><div><b>EXCEVA</b><span>Excellence Vanille</span></div></div>
+    <div class="tag">Producer · Processor · Exporter</div>
+    <h1>Premium Madagascar Bourbon vanilla. From our farmers to the world.</h1>
+    <p class="lede" style="color:#d9ccb8">Madagascar is home to the world's finest Bourbon vanilla. Working directly with farmers and grower cooperatives, we source, process and supply it to importers, distributors, food manufacturers and industrial processors worldwide.</p>
+    <div class="btns">
+      <a class="btn pri" href="#products">Discover our products</a>
+      <a class="btn ghost" href="#about">Our company</a>
+      <a class="btn ghost" href="#contact">Contact our export team</a>
+    </div>
+  </div>
+  <figure>
+    <img src="img/hero.jpg" alt="Black Bourbon vanilla beans with vanilla flowers on a wooden board">
+    <figcaption>Vanilla planifolia, Madagascar</figcaption>
+  </figure>
+</section>
+
+<section class="facts band" style="padding-block:28px" aria-label="Key facts">
+  <div class="wrap">
+    <div><b>Madagascar</b><span>Bourbon vanilla origin</span></div>
+    <div><b>~80 t</b><span>Annual exports today</span></div>
+    <div><b>200–225 t</b><span>Capacity we are growing towards</span></div>
+    <div><b>Air &amp; sea</b><span>FAS Sambava · FOB Tamatave</span></div>
+  </div>
+</section>
+
+<section id="about" class="band">
+  <div class="wrap two">
+    <div>
+      <div class="kicker">Who we are</div>
+      <h2>Rooted in Madagascar. Connected to the world.</h2>
+      <p>Excellence Vanille (EXCEVA) is a Madagascar-based vanilla producer, processor and exporter, specialising in the sourcing and supply of Madagascar Bourbon vanilla for international markets.</p>
+      <p>Our business is built on strong relationships with local farmers and grower cooperatives, giving us direct involvement in the supply chain from cultivation and harvesting through preparation, processing and export.</p>
+      <p>Successful vanilla trading takes more than a good product. It takes consistency, careful preparation, reliable supply and an understanding of what international customers need. Our sourcing network and export operations let us serve customers who need both specialist vanilla products and substantial commercial quantities.</p>
+      <p>We are committed to lasting relationships built on product quality, transparency and dependable service.</p>
+    </div>
+    <img src="img/farmer.jpg" alt="A grower hand-pollinating vanilla orchids among green vanilla vines">
+  </div>
+</section>
+
+<section id="products" class="band">
+  <div class="wrap">
+    <div class="kicker">Our products</div>
+    <h2>Authentic Madagascar vanilla, for every application.</h2>
+    <p class="lede">A range of Madagascar Bourbon vanilla for specialist retailers, wholesalers, food manufacturers and industrial processors. All beans are <em>Vanilla planifolia</em>, Madagascar origin.</p>
+    <div class="grid" id="grid"></div>
+    <div class="also">
+      <div><h3>Vanilla powder</h3><p>Natural vanilla powder for food manufacturers, ingredient distributors and specialist food applications. Moisture 10–15%, vanillin 1–1.5%.</p></div>
+      <div><h3>Vanilla seeds and caviar</h3><p>Natural vanilla seeds and caviar for premium confectionery, bakery, dairy, desserts and specialist food production.</p></div>
+      <div><h3>Packaging and storage</h3><p>Vacuum-bagged in cardboard boxes lined with refined paper, 25 kg net per box (48×38×32 cm; 15 kg for cuts). Store sealed, away from air and light, at 18–22°C.</p></div>
+    </div>
+    <p class="note">Products are available in different specifications and packaging formats, subject to availability. We welcome enquiries for individual requirements and larger commercial orders.</p>
+  </div>
+</section>
+
+<section class="supply band" id="supply">
+  <div class="wrap two" style="align-items:start">
+    <div>
+      <div class="kicker" style="color:var(--leaf)">Sourcing and supply capability</div>
+      <h2>A direct link to Madagascar's vanilla producers.</h2>
+      <p>Through our relationships with farmers and grower cooperatives, we maintain access to substantial quantities of locally produced vanilla, and the operational experience to prepare and export it for international customers.</p>
+      <div class="bars" role="img" aria-label="Annual exports: about 80 tonnes today, potential 200 to 225 tonnes">
+        <div class="bar"><span>Exports today</span><i style="width:35.5%"><em>~80 t</em></i></div>
+        <div class="bar"><span>Potential capacity</span><i class="pot" style="width:100%"><em>200–225 t</em></i></div>
+      </div>
+      <p style="font-size:15px">Metric tonnes per year.</p>
+    </div>
+    <div>
+      <p class="lede">We are actively seeking international partners for regular, long-term supply, from smaller wholesale quantities to regular commercial shipments and substantial industrial orders.</p>
+      <ul class="chips" id="chips"></ul>
+      <p style="margin-top:20px">Our objective is to be a dependable long-term supply partner for customers who value direct access to Madagascar vanilla, and a supplier able to grow alongside their business.</p>
+    </div>
+  </div>
+</section>
+
+<section id="quality" class="band">
+  <div class="wrap">
+    <div class="kicker">Quality and product integrity</div>
+    <h2>Quality begins at the source.</h2>
+    <p class="lede">The quality of finished vanilla depends on the care taken at every stage of its journey, from our growers to grading, packaging and export.</p>
+    <div class="steps" id="steps"></div>
+    <p class="note">Our commitment is to supply products that meet agreed specifications and the requirements of the markets in which our customers operate.</p>
+  </div>
+</section>
+
+<section id="why" class="band">
+  <div class="wrap">
+    <div class="kicker">Why choose EXCEVA</div>
+    <h2>More than a supplier. A long-term business partner.</h2>
+    <p class="lede">Choosing a vanilla supplier is an important decision. We offer a relationship built on sourcing experience, commercial capability and dependable supply.</p>
+    <div class="why" id="whyg"></div>
+  </div>
+</section>
+
+<section id="markets" class="band">
+  <div class="wrap two" style="align-items:start">
+    <div>
+      <div class="kicker">Our international markets</div>
+      <h2>Bringing Madagascar vanilla to the world's markets.</h2>
+      <p>We are building relationships with buyers across established and emerging vanilla markets, and welcome enquiries from:</p>
+      <ul class="regions" id="regions"></ul>
+    </div>
+    <div>
+      <h3>Who we work with</h3>
+      <ul class="buyers" id="buyers"></ul>
+      <p style="margin-top:16px">Whether you are an established importer or a manufacturer looking for a direct sourcing relationship in Madagascar, we would be pleased to hear from you.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="band">
+  <div class="wrap two">
+    <div>
+      <div class="kicker">Let's build a partnership</div>
+      <h2>Your Madagascar vanilla supply partner.</h2>
+      <p>Commercial vanilla buying comes down to grade, characteristics, quantity, packaging and destination. Tell us yours and our export team will reply with specifications, current availability and pricing.</p>
+      <p>Send us your destination airport or port and we can quote a delivered price.</p>
+      <div class="direct">
+        <a href="https://wa.me/261389708627" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.2.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.3-.3-.3-.6-.4z"/></svg>+261 38 97 086 27</a>
+        <a href="mailto:admin@exceva.net"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.2 7H4v1.2l8 5.3 8-5.3V7h-.2L12 12.2z"/></svg>admin@exceva.net</a>
+      </div>
+    </div>
+    <form id="enq" novalidate>
+      <h3 style="margin:0">Send an enquiry</h3>
+      <div class="row">
+        <label>Name<input id="f-name" autocomplete="name" required></label>
+        <label>Company<input id="f-company" autocomplete="organization"></label>
+      </div>
+      <div class="row">
+        <label>Country<input id="f-country" autocomplete="country-name"></label>
+        <label>Product
+          <select id="f-product">
+            <option>Black vanilla beans, Gourmet</option>
+            <option>Black vanilla beans, TK</option>
+            <option>Red vanilla, EU grade</option>
+            <option>Red vanilla, US grade</option>
+            <option>Short vanilla beans</option>
+            <option>Vanilla cuts</option>
+            <option>Vanilla powder</option>
+            <option>Vanilla seeds and caviar</option>
+            <option>Several products</option>
+          </select>
+        </label>
+      </div>
+      <div class="row">
+        <label>Quantity<input id="f-qty" placeholder="e.g. 500 kg per month"></label>
+        <label>Destination port or airport<input id="f-dest"></label>
+      </div>
+      <fieldset>
+        <legend>I would like</legend>
+        <div class="ticks">
+          <label><input type="checkbox" id="w-cat" checked>Product catalogue</label>
+          <label><input type="checkbox" id="w-price" checked>Latest price list</label>
+          <label><input type="checkbox" id="w-quote">A commercial quotation</label>
+          <label><input type="checkbox" id="w-sample">Samples</label>
+        </div>
+      </fieldset>
+      <label>Message<textarea id="f-msg" placeholder="Grade, packaging, supply schedule or anything else we should know"></textarea></label>
+      <div class="send">
+        <a class="btn pri" id="go-wa" href="https://wa.me/261389708627" target="_blank" rel="noopener">Send on WhatsApp</a>
+        <a class="btn ghost" id="go-mail" href="mailto:admin@exceva.net">Send by email</a>
+      </div>
+      <div id="out" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="band" style="padding-block:40px">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt=""><span>Excellence Vanille (EXCEVA)<small>Producer · Processor · Exporter of premium Madagascar Bourbon vanilla</small></span></a>
+    <div>
+      <p>Madagascar · admin@exceva.net · +261 38 97 086 27</p>
+      <p>© 2026 Excellence Vanille (EXCEVA). All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+const P=[
+ {n:"Black vanilla beans",g:"Gourmet grade",img:"black",t:"Whole, fleshy, flexible pods selected for distinctive aroma, flavour and appearance. For gastronomy, pastry, desserts, gourmet food production and specialist retail.",s:[["Moisture","32–35%"],["Vanillin","1.6–2.2%"],["Length","12–21 cm"],["Colour","Black, dark brown"]]},
+ {n:"Black vanilla beans",g:"TK grade",img:"tk",t:"Full, flexible black and brown pods, a strong value choice for chefs, distributors and premium ingredient applications.",s:[["Moisture","32–35%"],["Vanillin","1.6–2.2%"],["Length","12–21 cm"],["Colour","Black, brown"]]},
+ {n:"Red vanilla",g:"EU extraction grade",img:"red-eu",t:"Split or whole, flexible pods for transformation into extract or oleoresin for the food industry.",s:[["Moisture","25–28%"],["Vanillin","1.5–2%"],["Length","12–20 cm"],["Colour","Brown, reddish reflections"]]},
+ {n:"Red vanilla",g:"US extraction grade",img:"red-us",t:"Very dry, fine pods prepared for extraction and flavour production to US-type specifications.",s:[["Moisture","20–25%"],["Vanillin","1.5–2%"],["Length","12–20 cm"],["Colour","Reddish, yellowish reflections"]]},
+ {n:"Short vanilla beans",g:"Short extraction grade",img:"short",t:"Shorter, very dry pods, an economical choice for extract and oleoresin production.",s:[["Moisture","20–25%"],["Vanillin","1–2%"],["Length","10–12 cm"],["Colour","Reddish, yellowish reflections"]]},
+ {n:"Vanilla cuts",g:"Extraction cut",img:"cuts",t:"A practical, economical option for extraction companies, flavour manufacturers and industrial processors, in commercial quantities.",s:[["Moisture","15–20%"],["Vanillin","1–1.5%"],["Length","Under 13 cm"],["Colour","Reddish, yellowish reflections"]]}
+];
+const esc=x=>String(x).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+document.getElementById("grid").innerHTML=P.map(p=>`<article class="card"><img src="img/${p.img}.jpg" alt="${esc(p.n+', '+p.g)}" loading="lazy"><div class="in"><div class="grade">${esc(p.g)}</div><h3>${esc(p.n)}</h3><p>${esc(p.t)}</p><dl>${p.s.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl></div></article>`).join("");
+
+const buyers=["Vanilla importers and international wholesalers","Food ingredient distributors","Industrial vanilla extraction companies","Flavour and fragrance manufacturers","Chocolate, confectionery and bakery producers","Ice cream and dairy manufacturers","Food processing and ingredient companies","Specialist vanilla retailers and private-label businesses"];
+document.getElementById("chips").innerHTML=buyers.map(b=>`<li>${b}</li>`).join("");
+document.getElementById("buyers").innerHTML=buyers.map(b=>`<li>${b}</li>`).join("");
+document.getElementById("regions").innerHTML=["Europe","North America","Asia","Middle East","Australia","South America"].map(r=>`<li>${r}</li>`).join("");
+
+const Q=[["Direct sourcing","Close work with local farmers and grower cooperatives, with knowledge of product origin."],["Selection and grading","Careful selection and preparation by product type, grade and customer specification."],["Quality control","Attention to condition, moisture, preparation, handling, storage and packaging."],["Traceability","Sourcing and supply-chain records to support customer needs and export documentation."],["Food safety","HACCP-based food safety and handling procedures through processing and preparation."],["Organic production","We can discuss organic production and certification requirements with prospective customers."]];
+document.getElementById("steps").innerHTML=Q.map(([h,t])=>`<div><h3>${h}</h3><p>${t}</p></div>`).join("");
+
+const W=[["Madagascar origin","Based in Madagascar, with direct involvement in the country's vanilla production and supply network."],["Established sourcing relationships","Working with local farmers and grower cooperatives to keep access to quality vanilla."],["Commercial export experience","Experience handling and exporting substantial quantities of Madagascar vanilla."],["A diverse product range","From premium whole black beans to red vanilla, cuts and processed vanilla ingredients."],["Flexible arrangements","Open to discussing specifications, quantities, packaging and supply schedules to suit you."],["Long-term partnerships","Committed to reliable, mutually beneficial relationships with international buyers."]];
+document.getElementById("whyg").innerHTML=W.map(([h,t])=>`<div><h3>${h}</h3><p>${t}</p></div>`).join("");
+
+const $=i=>document.getElementById(i);
+const compose=()=>{
+  const want=[["w-cat","product catalogue"],["w-price","latest price list"],["w-quote","commercial quotation"],["w-sample","samples"]].filter(([i])=>$(i).checked).map(([,t])=>t);
+  const L=["Hello EXCEVA export team,","",
+   `I am interested in: ${$("f-product").value}.`,
+   $("f-qty").value&&`Quantity: ${$("f-qty").value}`,
+   $("f-dest").value&&`Destination: ${$("f-dest").value}`,
+   want.length&&`Please send: ${want.join(", ")}.`,
+   $("f-msg").value&&"",$("f-msg").value,"",
+   [$("f-name").value,$("f-company").value,$("f-country").value].filter(Boolean).join(", ")];
+  return L.filter(x=>x!==false&&x!==undefined&&x!==null&&!(x===""&&false)).join("\n").replace(/\n{3,}/g,"\n\n").trim();
+};
+const upd=()=>{
+  const body=compose();
+  $("go-wa").href="https://wa.me/261389708627?text="+encodeURIComponent(body);
+  $("go-mail").href="mailto:admin@exceva.net?subject="+encodeURIComponent("Vanilla enquiry: "+$("f-product").value)+"&body="+encodeURIComponent(body);
+};
+$("enq").addEventListener("input",upd);$("enq").addEventListener("change",upd);upd();
+$("enq").addEventListener("submit",e=>e.preventDefault());
+$("go-mail").addEventListener("click",()=>{
+  const o=$("out");o.className="on";
+  o.innerHTML='If your email app did not open, copy this message to <b>admin@exceva.net</b>:<pre></pre><button type="button" class="btn ghost" id="cp" style="min-height:44px">Copy message</button>';
+  o.querySelector("pre").textContent=compose();
+  $("cp").onclick=()=>navigator.clipboard.writeText(compose()).then(()=>$("cp").textContent="Copied",()=>$("cp").textContent="Select the text above to copy");
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
